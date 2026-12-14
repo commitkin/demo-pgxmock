@@ -1,0 +1,15 @@
+== control ==
+go version go1.27.5 linux/amd64
+11f15ec22a68bad1030375e8db9d887b0f8e65864319c729d2660fe7bda94f55  go.mod
+08b9425a4fd66832243a8858e98d3bf18102e7310d0dd2a9877b58609676bcbc  go.sum
+62e27b9f605bd9d996064fdf579fea1b7d8ee150dc67f33261e32e2320a47abd  batch.go
+10b4f313ec07c905449870f0d30ca766152ff46b2bed650f5ee8efb3b72eadf0  pgxmock.go
+5bed2121ad476c0eaede73e180e6e32989f5a9c966977a2bf5c1f9aa39fd8337  /inputs/change.zip
+6126151758544e8bfe8afc3721a4b497f0232919744ec024763799418d8267e2  -
+COMMITKIN_PACKAGE {"artifact":"5bed2121ad476c0eaede73e180e6e32989f5a9c966977a2bf5c1f9aa39fd8337","dependencies":"c98cc6b92d23acdb69d81e50abe75239c08a48cbb7009e9425145e8da0dd5c1e","installed":"5bed2121ad476c0eaede73e180e6e32989f5a9c966977a2bf5c1f9aa39fd8337","selected_version":"v5.11.0"}
+COMMITKIN_TEST_START
+COMMITKIN_RESULTS {"Passed":295,"Failures":null}
+github.com/jackc/pgx/v5 v5.11.0 => /tmp/commitkin-go-target
+/tmp/commitkin-go-target
+083c918aa9254484dc18a7552434ff4ff26970bf662e26f6876b5512d407811c  /tmp/commitkin-go-target/batch.go
+exit 0
